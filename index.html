@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GG Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garant:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Background blobs -->
+  <div class="blob blob-1" aria-hidden="true"></div>
+  <div class="blob blob-2" aria-hidden="true"></div>
+  <div class="blob blob-3" aria-hidden="true"></div>
+
+  <!-- ========== HEADER / NAV ========== -->
+  <header id="header">
+    <nav class="nav">
+      <a href="#hero" class="nav-logo">GG Studio</a>
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="theme-toggle" aria-label="Toggle light/dark mode">
+          <span class="theme-icon theme-icon--dark">☽</span>
+          <span class="theme-icon theme-icon--light">☼</span>
+        </button>
+        <button class="nav-toggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ========== HERO ========== -->
+    <section id="hero">
+      <div class="hero-content">
+        <p class="hero-eyebrow">Welcome to my portfolio</p>
+        <h1>Hi, I'm <span class="highlight">Gabriela Godfrey</span></h1>
+        <p class="hero-subtitle">Digital Media Student</p>
+        <p class="hero-tagline">I strive to build clean, user-focused digital experiences.</p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-secondary">Contact Me</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section id="projects">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects-grid">
+
+          <!-- Project Card -->
+          <article class="project-card fade-in">
+            <img src="imgs/ecomax.png" alt="Project 1 screenshot" class="img-contain" />
+            <div class="project-info">
+              <h3>EcoMax</h3>
+              <p>A mobile app that encourages motivated individuals to shop sustainably by rewarding them for supporting
+                local eco-friendly businesses. Currently in development.</p>
+              <div class="project-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Figma</span>
+                <span>User Testing</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/kinapolson/EcoMax">GitHub</a>
+                <a
+                  href="https://www.figma.com/proto/NscaMUiUmEq4tDEZsHTzxq/DIG4104---HiFI-Prototype?node-id=1-2&starting-point-node-id=1%3A2">Prototype
+                  Link</a>
+              </div>
+          </article>
+
+          <!-- Project Card 2 -->
+          <article class="project-card fade-in">
+            <img src="imgs/new_nouveau.png" alt="Project 2 screenshot" />
+            <div class="project-info">
+              <h3>Art Nouveau Gallery</h3>
+              <p>A small and simple webisite that showcases the art nouveau movement, reflecting the feeling of the
+                movement with the color scheme, fonts, and text designs.</p>
+              <div class="project-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+              </div>
+              <div class="project-links">
+                <a href="https://artnouveaugallery.netlify.app/">Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project Card 3 -->
+          <article class="project-card fade-in">
+            <img src="imgs/ecoquest.png" alt="Project 3 screenshot" class="img-contain" />
+            <div class="project-info">
+              <h3>EcoQuest</h3>
+              <p>A new idea for an AR app that educates users on the environment, transforming outdoor environments into
+                an interactive learning space through immersive overlays.</p>
+              <div class="project-tags">
+                <span>Wireframing</span>
+                <span>Figma</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://www.figma.com/proto/yZPtZVJH9Ru1mTQRRolh6m/EcoQuest-AR-Prototype?node-id=3-4&starting-point-node-id=3%3A4&t=n6IQGEcam2JT5Nr8-1">Prototype
+                  Link</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project Card 4 -->
+          <article class="project-card fade-in">
+            <img src="imgs/MMGame.png" alt="Project 4 screenshot" />
+            <div class="project-info">
+              <h3>Murder Mystery Game</h3>
+              <p>Murder Mystery at Blackwood Manor is an interactive web story that was written in Ink and stylized in
+                HTML and CSS. This was one of my first projects using front-end languages.</p>
+              <div class="project-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>Ink</span>
+              </div>
+              <div class="project-links">
+                <a href="https://gabriela-707.github.io/Murder-Mystery-Game/">Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project Card 5 -->
+          <article class="project-card fade-in">
+            <img src="imgs/pet_app.png" alt="Project 5 screenshot" class="img-contain" />
+            <div class="project-info">
+              <h3>PetMate</h3>
+              <p>A mobile application that tracks and manages users' pets' health and care. (This project is still in
+                the
+                very
+                early
+                stages of development and has only been prototyped using Figma.)</p>
+              <div class="project-tags">
+                <span>Wireframing</span>
+                <span>Figma</span>
+                <span>User Testing</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://www.figma.com/proto/U8ZeRBuZWNj1KE1eYXryxg/Pet-Mate-Prototype?node-id=2-6010&starting-point-node-id=2%3A6010&t=PLgFzF00YKZ02Ksg-1">Prototype
+                  Link</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project Card 6 -->
+          <article class="project-card fade-in">
+            <img src="imgs/quiz_deck.png" alt="Project 6 screenshot" />
+            <div class="project-info">
+              <h3>Quiz Deck</h3>
+              <p>A simple web-based flashcard application for creating, organizing, and studying custom card decks with
+                quiz
+                mode, user profiles, and cloud storage.</p>
+              <div class="project-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>AI</span>
+              </div>
+              <div class="project-links">
+                <a href="https://quizdeck.netlify.app/">Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section id="about">
+      <div class="container about-grid">
+        <div class="about-text fade-in">
+          <h2 class="section-title">About Me</h2>
+          <p>
+            I'm a senior at UCF studying Digital Media: Web Design, passionate about UI/UX and crafting digital
+            experiences that balance aesthetics with usability. I love working at the intersection of design
+            and front-end development to create interfaces that are intuitive, intentional, and visually polished
+            from concept all the way to a working product.
+          </p>
+          <div class="skills">
+            <h3>Skills</h3>
+            <ul class="skills-list">
+              <li>UX Design/Testing</li>
+              <li>Front-End</li>
+              <li>React</li>
+              <li>Figma</li>
+              <li>Responsive Design</li>
+              <li>Wireframing</li>
+              <li>Project Management</li>
+            </ul>
+          </div>
+          <a href="https://drive.google.com/file/d/11x2E0JfUCgXxlP_w6pexer1Tn2vPcVtk/view?usp=sharing"
+            class="btn btn-primary" target="_blank" rel="noopener">
+            View Resume
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <p class="contact-intro"> Send me a message! I'm always open to new opportunities.</p>
+        <form class="contact-form fade-in" id="contact-form">
+          <input type="hidden" name="access_key" value="9e9ffe8c-be4f-41c5-a284-90f4caa417b3" />
+          <input type="hidden" name="subject" value="New message from GG Studio portfolio" />
+          <input type="checkbox" name="botcheck" style="display:none;" />
+
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Your message..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" id="submit-btn">
+            <span class="btn-text">Send Message</span>
+            <span class="btn-loading" hidden>Sending...</span>
+          </button>
+
+          <p class="form-success" hidden>Thanks for reaching out — I'll get back to you soon!</p>
+          <p class="form-error" hidden>Something went wrong. Please try again.</p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-columns">
+
+        <!-- Col 1: Brand -->
+        <div class="footer-col footer-col--brand">
+          <a href="#hero" class="footer-logo">GG Studio</a>
+          <p>Digital Media Student</p>
+        </div>
+
+        <!-- Col 2: Navigation -->
+        <div class="footer-col footer-col--nav">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Connect -->
+        <div class="footer-col footer-col--connect">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="https://github.com/Gabriela-707">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/gabriela-godfrey-16087a361/">LinkedIn</a></li>
+            <li><a href="#" id="email-copy" data-email="gabriela_godfrey@outlook.com">gabriela_godfrey@outlook.com</a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Gabriela Godfrey</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
